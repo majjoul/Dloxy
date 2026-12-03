@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="google" content="notranslate">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lison Community - اكتشف والعب ألعاب المبدعين</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'IBM Plex Sans Arabic', sans-serif; background-color: #0f172a; color: #f8fafc; }
+        .game-card:hover { transform: translateY(-4px); }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- الشريط العلوي للمنصة -->
+    <header class="bg-slate-900/80 backdrop-blur-md border-b border-slate-800 px-8 py-4 flex items-center justify-between sticky top-0 z-30">
+        <div class="flex items-center gap-6">
+            <div class="flex items-center gap-2.5">
+                <div class="w-10 h-10 bg-gradient-to-tr from-indigo-600 to-violet-500 text-white rounded-2xl flex items-center justify-center font-black text-xl shadow-lg shadow-indigo-500/30">
+                    L
+                </div>
+                <span class="font-extrabold text-xl tracking-wide bg-gradient-to-r from-white to-slate-400 bg-clip-text text-transparent">Lison Community</span>
+            </div>
+            <nav class="hidden md:flex items-center gap-4 text-sm font-semibold text-slate-400">
+                <a href="#" class="text-white hover:text-indigo-400 transition">اكتشف</a>
+                <a href="#" class="hover:text-indigo-400 transition">المفضلة</a>
+                <a href="#" class="hover:text-indigo-400 transition">المتصدرون</a>
+            </nav>
+        </div>
+
+        <!-- شريط البحث والانتقال للاستوديو -->
+        <div class="flex items-center gap-4">
+            <div class="relative hidden sm:block">
+                <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute right-3.5 top-3"></i>
+                <input type="text" placeholder="ابحث عن لعبة..." class="bg-slate-800/80 border border-slate-700 text-xs rounded-xl pr-10 pl-4 py-2.5 w-64 text-white outline-none focus:border-indigo-500 transition">
+            </div>
+
+            <!-- زر الانتقال للاستوديو للصناعة -->
+            <a href="studio.html" class="flex items-center gap-2 bg-indigo-600 hover:bg-indigo-500 text-white px-4 py-2.5 rounded-xl text-xs font-bold transition shadow-lg shadow-indigo-600/30">
+                <i data-lucide="code" class="w-4 h-4"></i>
+                <span>افتح Lison Studio</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- المحتوى الرئيسي للمنصة -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-6 py-8 space-y-8">
+        
+        <!-- بانر ترحيبي مميز -->
+        <div class="relative rounded-3xl overflow-hidden bg-gradient-to-r from-indigo-900 via-violet-900 to-slate-900 p-8 md:p-12 border border-indigo-500/30 shadow-2xl flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="space-y-4 max-w-xl">
+                <span class="px-3 py-1 bg-indigo-500/20 text-indigo-400 border border-indigo-500/30 rounded-full text-xs font-bold">مرحباً بك في عالم Lison</span>
+                <h1 class="text-3xl md:text-4xl font-extrabold tracking-tight">العب، ابتكر، وتواصل مع ملايين اللاعبين</h1>
+                <p class="text-slate-300 text-sm leading-relaxed">استكشف آلاف عوالم الألعاب الفريدة التي صممها مطورون مثلك باستخدام Lison Studio، أو اصنع لعبتك الخاصة الآن!</p>
+            </div>
+            <div class="bg-slate-800/60 backdrop-blur-md border border-slate-700 p-6 rounded-2xl text-center space-y-2 min-w-[200px]">
+                <div class="text-2xl font-black text-indigo-400">1,420+</div>
+                <div class="text-xs text-slate-400">لعبة منشورة حتى الآن</div>
+            </div>
+        </div>
+
+        <!-- تصنيفات الألعاب -->
+        <div class="flex items-center gap-3 overflow-x-auto pb-2">
+            <button class="px-5 py-2 bg-indigo-600 text-white text-xs font-bold rounded-xl whitespace-nowrap shadow-md">🔥 الرائجة حالياً</button>
+            <button class="px-5 py-2 bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-semibold rounded-xl whitespace-nowrap transition">⚡ مغامرات وأكشن</button>
+            <button class="px-5 py-2 bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-semibold rounded-xl whitespace-nowrap transition">🧩 ألغاز وتحدي</button>
+            <button class="px-5 py-2 bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-semibold rounded-xl whitespace-nowrap transition">🏗️ بناء ومحاكاة</button>
+        </div>
+
+        <!-- شبكة عرض الألعاب (Game Cards) -->
+        <div class="space-y-4">
+            <h2 class="text-lg font-bold text-white flex items-center gap-2">
+                <i data-lucide="trending-up" class="w-5 h-5 text-indigo-500"></i>
+                <span>الألعاب الأعلى تقييماً</span>
+            </h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- بطاقة لعبة 1 -->
+                <div class="game-card bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-lg transition duration-300 flex flex-col">
+                    <div class="h-40 bg-gradient-to-tr from-blue-600 to-indigo-500 relative flex items-center justify-center">
+                        <i data-lucide="gamepad-2" class="w-16 h-16 text-white/40"></i>
+                        <span class="absolute bottom-3 left-3 px-2.5 py-1 bg-black/60 backdrop-blur-md text-[10px] font-bold rounded-lg text-emerald-400 flex items-center gap-1">
+                            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span> 340 يلعبون الآن
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+                        <div class="space-y-1">
+                            <h3 class="font-bold text-base text-white">مغامرة الجزيرة الغامضة</h3>
+                            <p class="text-xs text-slate-400">بواسطة: <span class="text-indigo-400 font-medium">AhmedDev</span></p>
+                        </div>
+                        <button onclick="alert('جاري تحميل اللعبة...')" class="w-full bg-indigo-600 hover:bg-indigo-500 text-white font-bold py-2.5 rounded-xl text-xs transition shadow-md shadow-indigo-600/20 flex items-center justify-center gap-2">
+                            <i data-lucide="play" class="w-4 h-4 fill-current"></i>
+                            <span>العب الآن</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- بطاقة لعبة 2 -->
+                <div class="game-card bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-lg transition duration-300 flex flex-col">
+                    <div class="h-40 bg-gradient-to-tr from-purple-600 to-pink-500 relative flex items-center justify-center">
+                        <i data-lucide="zap" class="w-16 h-16 text-white/40"></i>
+                        <span class="absolute bottom-3 left-3 px-2.5 py-1 bg-black/60 backdrop-blur-md text-[10px] font-bold rounded-lg text-emerald-400 flex items-center gap-1">
+                            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span> 180 يلعبون الآن
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+                        <div class="space-y-1">
+                            <h3 class="font-bold text-base text-white">سباق السرعة المجنون</h3>
+                            <p class="text-xs text-slate-400">بواسطة: <span class="text-indigo-400 font-medium">PixelMaster</span></p>
+                        </div>
+                        <button onclick="alert('جاري تحميل اللعبة...')" class="w-full bg-indigo-600 hover:bg-indigo-500 text-white font-bold py-2.5 rounded-xl text-xs transition shadow-md shadow-indigo-600/20 flex items-center justify-center gap-2">
+                            <i data-lucide="play" class="w-4 h-4 fill-current"></i>
+                            <span>العب الآن</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- بطاقة لعبة 3 -->
+                <div class="game-card bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-lg transition duration-300 flex flex-col">
+                    <div class="h-40 bg-gradient-to-tr from-amber-500 to-orange-600 relative flex items-center justify-center">
+                        <i data-lucide="box" class="w-16 h-16 text-white/40"></i>
+                        <span class="absolute bottom-3 left-3 px-2.5 py-1 bg-black/60 backdrop-blur-md text-[10px] font-bold rounded-lg text-emerald-400 flex items-center gap-1">
+                            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span> 520 يلعبون الآن
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+                        <div class="space-y-1">
+                            <h3 class="font-bold text-base text-white">مدينة البناء الكبرى</h3>
+                            <p class="text-xs text-slate-400">بواسطة: <span class="text-indigo-400 font-medium">BuilderX</span></p>
+                        </div>
+                        <button onclick="alert('جاري تحميل اللعبة...')" class="w-full bg-indigo-600 hover:bg-indigo-500 text-white font-bold py-2.5 rounded-xl text-xs transition shadow-md shadow-indigo-600/20 flex items-center justify-center gap-2">
+                            <i data-lucide="play" class="w-4 h-4 fill-current"></i>
+                            <span>العب الآن</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- بطاقة لعبة 4 -->
+                <div class="game-card bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-lg transition duration-300 flex flex-col">
+                    <div class="h-40 bg-gradient-to-tr from-emerald-600 to-teal-500 relative flex items-center justify-center">
+                        <i data-lucide="shield-alert" class="w-16 h-16 text-white/40"></i>
+                        <span class="absolute bottom-3 left-3 px-2.5 py-1 bg-black/60 backdrop-blur-md text-[10px] font-bold rounded-lg text-emerald-400 flex items-center gap-1">
+                            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span> 95 يلعبون الآن
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+                        <div class="space-y-1">
+                            <h3 class="font-bold text-base text-white">البقاء في البراري</h3>
+                            <p class="text-xs text-slate-400">بواسطة: <span class="text-indigo-400 font-medium">SurvivalKing</span></p>
+                        </div>
+                        <button onclick="alert('جاري تحميل اللعبة...')" class="w-full bg-indigo-600 hover:bg-indigo-500 text-white font-bold py-2.5 rounded-xl text-xs transition shadow-md shadow-indigo-600/20 flex items-center justify-center gap-2">
+                            <i data-lucide="play" class="w-4 h-4 fill-current"></i>
+                            <span>العب الآن</span>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="bg-slate-900 border-t border-slate-800 py-6 text-center text-xs text-slate-500">
+        <p>جميع الحقوق محفوظة © 2026 Lison Community</p>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
